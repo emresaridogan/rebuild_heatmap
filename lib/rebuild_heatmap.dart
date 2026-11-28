@@ -1,0 +1,21 @@
+// Public API barrel for rebuild_heatmap.
+export 'src/data/exporters/heatmap_console_exporter.dart';
+export 'src/data/exporters/heatmap_json_exporter.dart';
+export 'src/data/repositories/in_memory_rebuild_heatmap_repository.dart';
+export 'src/domain/constants/heatmap_limits.dart';
+export 'src/domain/entities/heat_level.dart';
+export 'src/domain/entities/heatmap_labels.dart';
+export 'src/domain/entities/heatmap_mode.dart';
+export 'src/domain/entities/heatmap_snapshot.dart';
+export 'src/domain/entities/heatmap_thresholds.dart';
+export 'src/domain/entities/widget_rebuild_metric.dart';
+export 'src/domain/repositories/rebuild_heatmap_repository.dart';
+export 'src/domain/usecases/evaluate_heat_level_usecase.dart';
+export 'src/domain/usecases/export_heatmap_report_usecase.dart';
+export 'src/presentation/overlay/heatmap_badge.dart';
+export 'src/presentation/overlay/heatmap_overlay_anchor.dart';
+export 'src/presentation/overlay/heatmap_overlay_controller.dart';
+export 'src/presentation/overlay/heatmap_overlay_layer.dart';
+export 'src/presentation/tokens/heatmap_tokens.dart';
+export 'src/presentation/tracking/auto_rebuild_tree_hook.dart';
+export 'src/presentation/tracking/rebuild_tracker.dart';
